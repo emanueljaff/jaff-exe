@@ -143,7 +143,7 @@ export const stackGroups = [
 
 export const contacts = [
   { label: "LinkedIn", href: "https://linkedin.com/in/jaffemanuel", handle: "/in/jaffemanuel" },
-  { label: "GitHub", href: "https://github.com/", handle: "@jaffalves" },
+  { label: "GitHub", href: "https://github.com/emanueljaff", handle: "@emanueljaff" },
   { label: "WhatsApp", href: "https://wa.me/5582996518025", handle: "Conversar agora" },
   { label: "E-mail", href: "mailto:emanueljaff@gmail.com", handle: "emanueljaff@gmail.com" },
 ];
